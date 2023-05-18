@@ -2,7 +2,8 @@ Example:
 
 Top Bar view:
 
-![image](https://github.com/dmitrysurnin/top-bar-windows-list/assets/2225884/a5d79b17-0988-48d5-9555-b64879e99d61)
+![image](https://github.com/dmitrysurnin/top-bar-windows-list/assets/2225884/40d387b9-37a8-45b6-9af2-5c15839b0cbd)
+
 
 Full Screen view:
 
